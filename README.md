@@ -37,34 +37,6 @@
 
 ---
 
-## 📌 Featured Projects
-
-### 🔐 Auth API  
-Production-ready authentication system  
-⭐ Node.js | Express | MongoDB | JWT  
-🔗 https://github.com/code-by-jatin/auth-api
-
-### 📝 Task Manager API  
-CRUD • Filters • Pagination  
-🔗 https://github.com/YOUR_USERNAME/task-manager-api
-
-### 📁User-Management API and UI  
-CRUD • Filters • Pagination
-🔗 https://github.com/code-by-jatin/user-management
-### 🛒 NestJS E-Commerce API  
-Products • Orders • Users • Auth  
-🔗 https://github.com/YOUR_USERNAME/nest-ecommerce
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=algolia" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_USERNAME&theme=algolia" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
