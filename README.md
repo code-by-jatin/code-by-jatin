@@ -9,13 +9,18 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&lines=Backend+Engineer;Node.js+%7C+TypeScript;Distributed+Systems+%26+Microservices;Building+Reliable+Backend+Systems" />
 </p>
 
-<!-- CONTACT LINKS -->
+<!-- SOCIAL ICONS -->
 <p align="center">
   <a href="https://www.linkedin.com/in/jatin-singh-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:jatin578989@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://jatinsinghdev.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="32" height="32" alt="Portfolio"/>
   </a>
 </p>
 
@@ -37,26 +42,31 @@ Backend-focused Software Engineer with 3 years of experience building and mainta
 ## 🛠️ Tech Stack
 
 ### Backend & Languages
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,typescript,express,nestjs" />
 </p>
 
 ### Databases & Messaging
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,rabbitmq" />
 </p>
 
 ### Cloud & Infrastructure
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,firebase" />
 </p>
 
 ### Frontend
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,redux,tailwind" />
 </p>
 
 ### Tools
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
@@ -73,20 +83,6 @@ Backend-focused Software Engineer with 3 years of experience building and mainta
 - CI/CD & Infrastructure
 
 ---
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jatin-singh-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto: jatin578989@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://jatinsinghdev.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</p>
 
 <p align="center">
   <i>Building things that work, scale and last.</i>
