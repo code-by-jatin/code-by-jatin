@@ -1,47 +1,73 @@
-<h1 align="center">👋 Hey, I'm Jatin</h1>
 
-<h3 align="center">🔥 Backend Developer | Node.js • Express • MongoDB • NestJS • React</h3>
+<h1 align="center">Hey, I'm Jatin Singh 👋</h1>
+
+<h3 align="center">Backend Engineer | Node.js • TypeScript • Distributed Systems</h3>
+
+<p align="center">
+  Building scalable backend systems, APIs and real-world applications.
+</p>
 
 ---
 
-## 🚀 About Me
-- 🧩 Backend Developer (Node.js, Express, NestJS, MongoDB)
-- 🔐 Authentication (JWT, OTP, Role-based), Middlewares, Clean APIs
-- 🎨 Frontend experience with React + Tailwind CSS
-- ☁️ Familiar with AWS S3 & Firebase Storage
-- 📚 Learning System Design • Serverless • Microservices
+## About Me
+
+- 💻 Backend-focused Software Engineer with 3 years of experience building production applications.
+- ⚙️ Working with Node.js, TypeScript, NestJS and distributed backend systems.
+- 🗄️ Experienced with MongoDB, PostgreSQL, Redis and ScyllaDB.
+- 🔐 Building authentication systems, REST APIs, real-time applications and payment integrations.
+- 🐳 Experience with Docker, Linux, Nginx, PM2 and CI/CD workflows.
+- 🚀 Interested in backend architecture, system design, scalability and reliability.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
-### 🔥 Backend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mongoose" />
+### Backend & Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,typescript,express,nestjs" />
 </p>
 
-### 🎨 Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind" />
+### Databases & Messaging
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,rabbitmq" />
 </p>
 
-### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,firebase,docker" />
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind" />
 </p>
 
-### ⚙️ Tools
-<p align="left">
+### Cloud & Infrastructure
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,firebase" />
+</p>
+
+### Tools
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
 
 ---
 
+## Engineering Interests
 
-## 🤝 Connect With Me
+- Distributed Systems & Microservices
+- Authentication & Authorization
+- Real-time Communication
+- Database Optimization
+- Caching & Queue Processing
+- API Performance & Scalability
+- System Design
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/Follow%20on%20GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+---
+
+## Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/jatin-singh-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://jatinsinghdev.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
 </p>
